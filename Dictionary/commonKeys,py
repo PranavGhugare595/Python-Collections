@@ -1,0 +1,11 @@
+
+# Find common keys in two dictionaries
+
+dict1 = {"a": 10, "b": 20, "c": 30}
+dict2 = {"b": 40, "c": 50, "d": 60}
+
+common = dict1.keys() & dict2.keys()
+
+print("First Dictionary:", dict1)
+print("Second Dictionary:", dict2)
+print("Common Keys:", common)
